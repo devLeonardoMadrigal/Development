@@ -12,7 +12,7 @@ import UIKit
  7.Differnt collections- Array, set, dictionary usages - Done
  8.Differnt Loops (for loop , while loop, repeat while) usage for Array, set, dictionary - Done
  9.Struct Usage and example for it - Done
- 10.Create a dictionary mapping product IDs (String) to stock counts (Int). Update stock for a product.
+ 10.Create a dictionary mapping product IDs (String) to stock counts (Int). Update stock for a product. Done
  Optionals and optionals unwrapping - Done
  Tomorrow in classroom you need to explain your written code, so dont rush in finishing the assignment, take your time and do it throughly.
  Once Completed this and push to code to githib and share link of it in this group itself.
@@ -229,4 +229,13 @@ struct KotlinKnowledge{
 // 10.Create a dictionary mapping product IDs (String) to stock counts (Int). Update stock for a product.
 
 
+var products: Dictionary = [
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4
+]
 
+print(products)
+products["1"] = 11
+print(products)
